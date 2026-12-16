@@ -7,7 +7,7 @@ publishing {
         create<MavenPublication>("release") {
             groupId = "com.getflex.checkout"
             artifactId = "flex-checkout-android"
-            version = "1.9.3"
+            version = "1.10.0"
 
             artifact(file("libs/flex-checkout-android-release.aar")) {
                 extension = "aar"
